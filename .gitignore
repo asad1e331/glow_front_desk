@@ -1,0 +1,10 @@
+node_modules/
+.dart_tool/
+build/
+.DS_Store
+
+.idea/
+*.iml
+.dart_tool/
+build/
+node_modules/
